@@ -1,0 +1,23 @@
+-___PORQUE HYA QUE PUBLICAR UN SITIO WEB?___: un sitio web se conpone de fichero(las paginas html)
+y todos los ficheros tienen imagenes y videos que se emplean en las paginas html
+un sitio web se desarrolla en un ordenador que se suele denominar servidor de desarrollo(en muchos casos el servidor de desarrolllo suele ser la pc del programador)
+normal mente el servidor de desarrollo no esta conectado permanente mente a internet
+lo cual plantea un proble ya que los usuarios que quieran acceder a l sitio web se pueden llevar la desagradable sorpresa 
+de que aveces no pueden acceder al sitio web, porque el ordenador esta apagado o desconectado de internet
+a demas 4el servidor de desarollo suele ser un ordenador que no esta preparado para brindar servicion a cientos de usuarios a la vez
+sinembargo el servidor de produccion si esta preparado
+
+
+una vez desarrollado un sitio web se debe copiar del servidor de desarrollo al servidor de produccion 
+para que este disponible para cualquier usuario en cualquier momento
+ la copia de un sitio web desde el servidor de desarrollo a un servidor de produccion se puede realizar de diferntes formas
+una muy comun es mediante FTP (FILE TRANSFER PROTOCOL)
+para realizar el envio se debe usarun programa muy especifico que se llama CLIENTE DE FTP.
+normalmente la mayoria de los sistemas operativos incluyen un fpt muy sencillo 
+
+estan los clientes fpt que vienen por defecto en tu sistema operativo o podes descargar apps gratuitas o de pago
+
+GRATUITAS: WINSCP.NET
+
+PAGO SMARTFTP.COM
+ TAMBIEN EXISTE CLIENTES ONLINE DE FTP COMO : NET2FTP

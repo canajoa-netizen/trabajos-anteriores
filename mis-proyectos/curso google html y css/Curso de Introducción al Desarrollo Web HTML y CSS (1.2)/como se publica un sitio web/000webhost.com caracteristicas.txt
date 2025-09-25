@@ -1,0 +1,38 @@
+000webhost.com caracteristicas
+
+*1500mb de alamcenamiento
+
+*100gb de trafico de datos
+
+*permite uso de php
+
+*tienen un sencillo creador de sitios web
+
+*permite la carga de 10 scripts
+
+*Acceso mediante FTP a travez de un usuario
+
+*permite dos bases de datos mySQL
+
+*permite 5 dominios y 5 sub dominios
+
+*5 correos
+
+*soporte basico
+
+pasos para crear una cuenta 
+
+1 ir a la pagina de 000webhost y precionar  order now
+
+2 Rellenar formulario de registro
+
+3 crear dominio
+
+4 codear correo electronico y darle activar al anlace de activacion
+
+5 ir al panel de administracion (opcion "fie mannager")
+
+6 contraseña del directorio de fichero =contraseña cuenta
+
+7
+

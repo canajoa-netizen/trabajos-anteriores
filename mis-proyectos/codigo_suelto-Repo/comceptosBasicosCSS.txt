@@ -1,0 +1,9 @@
+html y css 2 clase 1
+
+conceptos basicos de css 
+
+css = cascading style sheets
+
+cada nivel de css se construye sobre el otro agregando funciones
+
+es recomendable usar ccs 2.1 por que es el que hagarra la mayoria de los navegadores

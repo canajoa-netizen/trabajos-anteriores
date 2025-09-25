@@ -1,0 +1,19 @@
+como pasar codigo de html 4 y xhtml1 a html5
+
+etiquetas para eitar el abuso de las etiquetas spam y div :
+
+*<header> : cabecera
+
+*<nav> : barra o menu de navegacion
+
+*<main>  :sona de contenido principal
+
+*<article> : entradas o articulos
+
+*<section>
+
+*<aside> :panel con informacion adicional
+
+*<figure> : fotos de la pagina
+
+*<footer> : pie de pagina 

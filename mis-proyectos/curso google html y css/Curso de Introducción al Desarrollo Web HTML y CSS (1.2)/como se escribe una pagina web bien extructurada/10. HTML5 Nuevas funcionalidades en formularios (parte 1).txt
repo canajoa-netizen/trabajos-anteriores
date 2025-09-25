@@ -1,0 +1,85 @@
+10. HTML5: Nuevas funcionalidades en formularios (parte 1)
+
+____VALORES NUEVOS PARA <INPUT> TYPE____
+
+*url : se usa en aquellos campos que deban contener una direccion web. es automaticamente validado cuando el formulario es enviado
+
+*tel : se usa para aquellos campos donde se deba introducir numeros de telefonos para v<aalidar se debe complementar con pattern
+
+*email se usa para definir compos donde se deba intruduccir una direccion de correo electronico
+
+*number : se usa para definir campos donde se deba introducir un valor numerico
+
+*color : se usa para definir un campo ddonde el usuario pueda seleccionar un color de una paleta de colores
+
+*search : se usa para definir campos de busquede en formato de texto
+
+*range : se usa para definir una campo donde el usuario deba elegir un valor numerico que este dentro de un rango establecido
+
+*datetime : permite al usuario elegir la hora, sona horaria a demas que el año mes y dia
+
+*datetime local : permite al usuario elegir hora mes dia y año (no se permite elegir zona horaria)
+
+*date : permite al usuario elegir dia mes y año
+
+*month : permite al usuario elegir un mes y un año expesifico
+
+*week : permite al usuario selecionar una semana y un año especificos 
+ 
+*time : permite al usuario selecionar la hora en formato de hora y minutos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

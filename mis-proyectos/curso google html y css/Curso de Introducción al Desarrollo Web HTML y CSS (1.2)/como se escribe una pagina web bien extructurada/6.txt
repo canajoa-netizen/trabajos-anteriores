@@ -1,0 +1,22 @@
+validacion de codigo html
+
+
+lenguaje html fuye dezarrollado pot timber slin rn 1990 tomando como bas sgml
+
+doctype 
+
+
+como valido el cfodigo de html? : con la herramienta del w3c
+
+
+
+
+1 intrucir url
+
+2 comprobar/validar
+
+3 si hay un error siempre corregir el primer error
+
+
+
+

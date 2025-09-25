@@ -1,0 +1,45 @@
+_____CARACTERISTICAS DE EL SERVICIO DE ALOJAMIENTO HOSTINGER GRATUITO
+
+* 2GB de almacenamiento
+
+* 100GB de trafico de datos
+
+* interfas en español
+
+* permite el uso de php
+
+* tiene un sencillo creador de sitios web
+
+* permite carga de 50 scripts
+
+* Acceso mediante FTO a travez de 2 usuarios (no esta permitido el accesoanonimo)
+
+* permite 2 bases de datos mySQL 
+
+* permite 2 subdominios
+
+* permite tareas programadas
+
+*streaming de audio y video
+
+* dos correos
+
+* soporte basico
+
+pasos para subir una pagina web en hostinger
+
+1 crear cuenta (llenar formulario de registro)
+
+2 ir al correo electronico y abrir el mail de activacion de cuenta
+
+3 acceder a administrar
+
+4 en administrar anda a importar sitio
+
+5 casrgar el archivo comprimido
+
+6 escrbir la direccion de la pag web
+
+7 es necesario subir el sitioweb completo cada vez que querramos hacer un cambio
+
+8

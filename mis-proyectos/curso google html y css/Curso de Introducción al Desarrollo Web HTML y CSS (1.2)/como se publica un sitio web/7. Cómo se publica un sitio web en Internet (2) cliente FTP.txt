@@ -1,0 +1,12 @@
+en esta ocacion usaremos un programa de cliente de fpt llamado filezilla: filezilla-project.ort
+lo primero que te descargas no es el programa en si es una administrador de descargas que te ara unas preguntas
+una vez instalado el programa te recomiendo que consultes la documentacion basica
+las instruciones de uso basicas y como configura filesilla en la red local
+
+
+hya diferentes formas de extableser unja conecion : conexion rapida
+
+conexion rapida: para acceder nos pide unos dato que lo sacaremos de nuestro servicio de hosting en carpeta acceso fpt
+paso 1 datos de cuentas fpt
+paso 2 establecer coneccion
+paso 3 subir sitio web

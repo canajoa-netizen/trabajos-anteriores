@@ -1,0 +1,59 @@
+4. HTML: tablas
+
+___Que son las tablas?__:En Wikipedia es una forma grafica de representar informacion de manera
+esquematizada, ordenada y compacta (las tablas se organizan en filas y celdas)
+
+---> <table> </table> : la  etiqueta table indica el inicio y cierre de la tabla (el resto de etiquetas necesaria mente estaran recogida entre table y /table
+
+----> <tr></tr> (table row) : representa una nueva fila de la tabla
+
+-----> <td></td> (table data cell) :celda de datos
+
+------> <th> (Table Header cell) = Celda de cabezera : sirve para añadir cemantica a la tabla
+
+-------> <thead> : agrupa una o mas filas de cabecera
+
+--------> <tbody> : se utiliza para agrupar filas de cuerpo
+
+---------> <tfood> : agrupa filas de pies  (es decir al final de la tabla)
+
+----------> <caption>TITULO</caption> :añade un titulo sobre la tabla
+
+_____unificar celdas _:
+
+* colspan = <td colspan="x">...</td> : agrupa celdas por columnas
+
+* rowpan = <td rowpan="x">...</td> : agrupa celdas por fila
+
+para dar estilos por columnas usaremos: 
+
+*colgroup = <colgroup>...</colgroup>
+
+*col = <col/> : (esta etiqueta no tiene cierre pero conviene cerrarla para evitar errores)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

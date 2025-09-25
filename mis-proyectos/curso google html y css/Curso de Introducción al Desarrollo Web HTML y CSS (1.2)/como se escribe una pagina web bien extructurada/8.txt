@@ -1,0 +1,8 @@
+
+html5 <camvas> el cambas olienzo es una parte de la pagina donde podemos dibujar
+
+html5 svg sirve para generar graficos vectoriales
+
+html5 api de geolocalizacion para js 
+ 
+html5 var worker es una api que permite crear multiples siclos de ejecuccion que se ejecutan en paralelo

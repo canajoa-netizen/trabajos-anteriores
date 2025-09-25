@@ -1,0 +1,66 @@
+____ERIQUETAS DE FORMULARIOS___
+
+---> FIELDSET : agrupa segmento de un formulario que estan relacionados entre si
+____etiquetas para <fieldset>
+-legend: para hacer un titulo en un enunciado
+
+---> LABEL : el elemento label no muestra nada en pantalla, sinembargo es una etiqueta que mejora la usabilidad y accesibilidad de los formularios
+____atributos de <label>
+_for = for="identificador" : este atributo espera el identificador del control del formularios con el que se va a asociar
+
+---> TEXTAREA = <textarea></textarea> : ventana para ingresar texto
+____atributos de <textarea>
+
+_cols = cols="numero": anchura. (20 por defecto)  
+
+_rows = rows="numero: alto. (2 por defecto)
+ 
+
+---> SELECT :CREA LISTAS DE FORMULARIOS DESPLEGABLES
+
+___atributos para slect:
+
+*multiple
+---> multiple="multiple"
+
+*name
+
+
+_____etiquetas para select:
+
+*option : 
+---> <option value="valor"> texto para el cliente </option> value sara el valor del elemento select cuando se le envie el resultado
+
+_lista desplegable
+----> <select> <option value="HTML> HTML </option> <option value="CSS"> CSS </option> </select>
+
+y al añadir multiple dentro del select se transforma en una lista multiple
+-----> <select multiple="multiple"> <option value="HTML> HTML </option> <option value="CSS"> CSS </option> </select>
+
+*optgroup :con aptgroup podemos agrupar las opciones
+
+---> <optgruop label="texto"> <option> </option>  <option> </option> ... </optgruop>
+
+----> <select> <optgroup label="HTML"> <option value="tables"> tablas </option> <option value="FORM"> FOTMULARIOS </option> </optgroup> <optgroup label="CSS"> ... </select>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

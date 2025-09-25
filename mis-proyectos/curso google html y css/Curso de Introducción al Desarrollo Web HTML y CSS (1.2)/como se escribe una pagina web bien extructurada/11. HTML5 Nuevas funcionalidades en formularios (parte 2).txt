@@ -1,0 +1,109 @@
+11. HTML5 Nuevas funcionalidades en formularios (parte 2)
+
+
+nuevos atributos de html5 
+
+*autocomplete : el atributo autocomplete nos permite especificar si un campo debe de tener la opcion auto completado o no. cuando este´ activado el navegado completara el formulario con el valor que el usuario alla completado los campos anteriormente
+este atributo funciona con el elemento form y los siguientes inputs
+-text
+-search
+-url
+-tel
+-email
+-date pickers
+-password
+-range
+-color
+
+EJ: <form autocomplete="on"> <input type="email" name="email" autocomplete="of">
+
+*autofocus : este atributo permite expecificar en que campo queremos que se coloque el foco cuando se carga la pagina (es un atributo de tipo boleano, no deberemos definir mas de un elemento con este atributo en la misma pagina
+auto foco : problemas de accesibilidad se aconseja usar en campo de busqueda
+EJ <input type="text" name="nombre" autofocus/>
+
+
+*min y max : sirven para darle un rango de valor numerico es decir min 2 max 14 (entre 2 y 14) el campo no permitira al usuario agregar un valor arriba del maximo y abajo del minimo
+EJ: <input type="number" name="cantidad" min="2" max="14">
+este atributo funciona con los inputs
+-number
+-rabge
+-date
+-datetime
+-datetime local
+-month
+-time
+-week
+
+*step : expecifica los intervalos numericos validos para un elemento input este atributo puede ser usado con max y min para crear un rango cerrado de valores validos
+
+*pattern : permite validar un elemento input en base a una exprecion regular
+funciona con los inputs
+-text
+-search
+-url
+-tel
+-email
+-password 
+
+*placeholder este atributo permite mostrar una pista de lo que se debe ingresar ewn el campo de entrada
+tipos de inputs
+
+-text
+-search
+-url
+-tel
+-email
+-password
+
+
+*requiered este atributo es un boleano que expesifica que el campo debe estar completo antes de enviar el  formulario (campo obligatorio
+
+inputs 
+-text
+-search
+-url
+-tel
+-email
+-date pickers
+-password
+-number
+-checkbox
+-radio
+-file
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

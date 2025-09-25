@@ -1,0 +1,50 @@
+_____VELOCIDAD DE TRANSFERENCIA__:la velocidad de transferencia o ancho de banda (en ingles Bandwidth).
+es la cantidad de datos que se pueden enviar a travez de un canal de comunicacionpor unidad de tiempo
+para los servidor3es web las medidas se miden en kbps/mbps(en los planes de alojamientos mas economicos no se indica)
+un ancho de banda ilimitado es imposible.
+el ancho de banada influye en el tiempo de respuesta del servidor web y  en el tiempo 
+que necesita un vicitante para acceder a una pagina web (por tanto es un parametro que afecta a nuestro citio web)
+
+
+____LENGUJE DE PROGRAMACION___:El lenguaje de programacion (programing language. en ingles) se emplea para dar las intruciones de calculo al ordenador 
+y permite crear app web 
+si planeamos hacer una app web es importante verificar que lenguajes podemos usar.
+
+
+
+
+
+_____BASE DE DATOS__:La base de datos o sistema gestor de base de datos (database en ingles) es el software que permite almacenar y recuperar
+los datos que necesita una aplicacion de forma rapida segura y extructurada
+
+
+
+______Dominio___: El dominio o nombre de dominio (domain, domain name. en ingles) es el nombre
+mediante el cual los visitantes van a encontrar nuestra pagina web
+
+-----subdominios----> los dominios permiten crear subdiviciones del dominio principal
+se emplean para crear sitios web bajo el paraguas del sitio web principal.
+por ejemplo los sub dominios se utilizan para crear varios sitios web en funcion de la situacion geografica
+
+algunas emprezas de alojamientos ofrecen una cantidad ilimitada de dominios y sub dominios
+necesitariamos manejar multiples dominios y sub dominios si queremos organizar el sitio web en diferentes sexiones
+
+
+
+
+____OTROS___: otras carecteristicas que puedes  comparar entre diferentes sitios de alojamientos son el numero de cuentas de correo electronico , ftp y ssh que nos ofrecen
+si se facilintan scripts y librerias preinstaladas
+aplicaciones preinstaladas que existen
+el panel de control que ofrecen
+si ofrece analisis estidistico de las visistas al sitio web y acceso directo a los fichero de registro o logs
+si ofrece un servicio de copia de seguridad
+si ofrece el servicio cron que permite programar proces en segundo plano
+si se pueden realizar conexiones seguras al servidor con ssl
+si tienen capasidades de streaming de video y audio
+
+
+
+
+
+____PRECIO__: calidad/precio
+periodo de contratacion

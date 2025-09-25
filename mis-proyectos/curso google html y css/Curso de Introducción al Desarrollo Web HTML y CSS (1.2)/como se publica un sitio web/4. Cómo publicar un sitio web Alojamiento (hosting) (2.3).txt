@@ -1,0 +1,133 @@
+CRITERIOS PARA TENER EN CUENTA CUANDO QUERES CONTRATAR  UN PLAN DE ALOJAMIENTO
+
+ESTOS CRITERIOS SON:
+
+1: LA CALIDAD: que la empresa cumpla lo que hemos contratado y que resuelva los problemas que tengamos rapidamente.
+
+2: EL SISTEMA OPERATIVO: el sistema operativo que emplea el servidor web
+
+3: ALMACENAMIENTO: el espacio de almacenamiento que proporciona
+
+4: TRANSFERENCIAS: los limites mensuales para la transferencia de datos
+
+5: VELOCIDAD DE TRANSFERENCIA: la velocidad de transferencia maxima que podemos tener
+
+6: LENGUAJE DE PROGRAMACION: los lenguajes de programacion que permite emplear
+
+7: BASES DE DATOS: si permite crear bases de datos y cuantas
+
+8: DOMINIOS/SUBDOMINJIOS: si emite multiples dominios y subdominios
+
+9: OTROS: com el numero de cuentas de correo que se pueden crear o si proporciona plantillas para crear sitios web
+
+10:PRECIO: 
+
+
+
+__1___CALIDAD____
+___:es dificil saber la calidad del producto sin antes probar el producto
+
+para que sea buena la calidad el producto debe cumplir con lo que promete, resolver los
+ problemas que tengamos y que ofrezca la maxima disponibilidad y fiabilidad
+
+___-INDICADORES-____
+______:algunos indicadores que nos pueden ayudar a averiguar la calidad de una empresa de alojamiento son:
+"la calidad de la pagina web de alojamiento, mirando la profecionalidad de la misma."
+"las opiñones de clientes antiguos y actuales"
+"el tiempo que lleva operando la empreza"
+"el nivel de soporte que ofrece la empreza, por ejemplo si ofrece una cecion de documentacion de manuales o
+si ofrece un apartado de preguntas frecuentes"
+"si la empreza ofrece un servicio de atencion al cliente y resolucion de problema,
+ademas hay que comprobar los mecanismo de contacto que ofrece la empreza."
+
+
+
+__2____SISTEMA OPERATIVO__: o Operating system es el software que efectua la gestion
+de los procesos basicos de un ordenador y permite la normal ejecucion del resto del software
+quese quiere emplear
+
+
+
+_____los dos sistema operativos que normalmente vamos a encontrar rn los planes de alojamiento son
+*linux -> server -> = Apache
+*windows -> server -> = internet information server (iis)
+
+
+
+____-que sistema operativo elegir?-___:el sistemo operativo que vas a elegir depende del
+ lenguaje de programacion y de los servicios adicionales que queramos utilizar.
+
+"eligiremos linux cuando querramos usar lenguajes de programacion como : PHP, Phyton,
+ Perl, jsp. y la base de datos es MySQL, PostgreSQL"
+
+"elegiremos windows cuando querramos usar los lenguajes de programacion: ASP, ASP.NET
+y la base de datos Acccess, SQL Server"
+
+
+normalmente un alojamiento en linux es mas barato que en windows, ya que la empresa
+ de alojamiento se ahorra la licencia del sistema operatvo, tambien suele ser mas barato
+ porque hay mejores herramientas para la administracion de servidores linux lo cual abarata los coste de administracion
+
+
+
+__3__-ALMACENAMIENTO-___: el almacenamiento o espacio en disco (disk space, disk storage o hosting space. en ingles)
+ es el espacio del sistema de archivos del servidorque nos ofrece la empreza de 
+alojamiento para almacenar nustro sitio web.
+
+____-unidad de medida_---> megabytes/gigabytes. y en la actualidad suele empezar a partir de 1gb
+
+"el espacio web suele ser un cebo para traer clientes a veces se ofreces espacios muy
+ grandes para que el usuario pience que mientras mas espacio mejor.
+sin enbargo el espacio para la empreza es lo mas irrelevante y barato, por lo que un
+ espacio web muy grande no implica que la empreza sea buena"
+
+
+"en algunos planes de alojamiento nos pueden penalizar si superamos el limite de almacenamiento fijado"
+
+ es muy importante saber que incluye el concepto de espacio web ya que nos podemos llevar la desagradable sorpresa
+de que incluya todo lo que vamos a usar en el servidor: sitio web, bases de datos, buzones de correo, archivos de registro.
+y entonces el espacio real para el citio web se vera reducido drastica mente
+
+
+____-¿que almacenamiento necesito?-----> el espacio web de almacenamiento que necesitamos depende del tamaño de nuestro citio web
+es mejor ser concerbador calcular un tamaño estimado y aumentarle un 20% o 30% 
+por si nos quedamos corto en el calculo o para futuras amplaciones a corto plazo
+
+
+
+
+
+trafico ilimitado es imposible
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

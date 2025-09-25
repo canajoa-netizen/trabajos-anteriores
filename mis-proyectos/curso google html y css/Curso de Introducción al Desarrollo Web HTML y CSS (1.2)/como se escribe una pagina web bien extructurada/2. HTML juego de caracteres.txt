@@ -1,0 +1,50 @@
+2. HTML juego de caracteres
+
+Pingala : matematico hindu del siglo 3 a.C
+
+
+Leibniz : matematico siglo 17  uso el 0 y el 1 y sistema vinario actual
+
+
+
+
+____ la regla mas importante : utiliza siempre el mismo juego de caracteres en todo lo que hagas
+
+significa que todos los ficheros que compongan tu sitio web deben deben estar almacenados en el mismo juego de caracteres
+
+
+que juego de caracteres devo usar? = UTF-8 sin bom 
+si no = ISO-8859-1 latin1 español y idiomas de europa
+ pero si necesitas escribir el signo euro te recomiendo usar = ISO-8859-15 latin 9
+
+
+como indico el juego de caracteres en html?
+ se realiza mediante una etiqueta llamada  <meta> que se escribe en el head pero depende la vercion de html que estes usando
+si estas usando html 4 debes usar esta sintaxis = <meta http-equiv="Content-Type" content="text/html; charset=utf-8>
+
+si estas utilizando html 1 esta sintaxis = <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+o esta <meta http-equiv="Content-Type" content="text/html; charset=utf-8"></meta>
+
+si estas en html 5 = <meta charset="utf-8"> o <meta charset="utf-8/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+

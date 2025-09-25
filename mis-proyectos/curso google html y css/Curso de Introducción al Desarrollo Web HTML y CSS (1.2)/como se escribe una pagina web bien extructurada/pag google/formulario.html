@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+
+<html lang="es">  <!--con lang indicamos el idioma base de los valores de los  atributos y del texto del contenido--> 
+
+<head>
+
+    <meta charset="utf-8"> <!--charset sirve para especificar la codificacion de caracteresde marcado del documento-->
+<title>nuevas caracteristicas de html5 en formularios</title>
+
+
+
+</head>
+
+
+<body>
+
+<h1>nuevas caracteristicas de html5 en formularios</h1>
+
+<p>este es un ejemplo sobre las nuevas caracteristicas de html5 en formularios</p>
+
+<form id="form-order"><!--la etiqueta form se usa para crear formularios de entrada en html-->
+
+    <p>
+        <label for="name" > nombre Obligatorio</label> <!-- placeholder crea un ejemplo que desaparece cundo escribimos-->
+        <input type="text" name="name" id="name"
+        placeholder="Juan Perez" 
+        autofocus
+        autocomplete=""
+        required>
+
+    </p>
+
+    <p>
+    <label for="passwd" > Contraseña Obligatoria</label> 
+    <input type="password" name="passwd" id="passwd"
+    placeholder="qwe1234"
+    pattern="[a-z] (3) [0-9] (4)"
+    required /> (la contraseña debe tener 3 letras y cuatro numeros)
+
+
+    </p>
+
+
+    <p>
+        <label for="phone" > Telefono</label> 
+        <input type="tel" name="phone" id="phone" placeholder="+5646541541"/>
+    
+    </p>
+
+    <p>
+        <label for="email" > Email</label> 
+        <input type="email" name="email" id="email" placeholder="ejemplo@email.com"/>
+
+
+
+    </p>
+
+    <p>
+
+        <label for="website" > tu pag web</label> 
+        <input type="url" name="website" id="website" placeholder="www.tuweb.com"/>                                                                                                                                                                                                                                                                                                                                        
+
+    </p>
+
+
+    <input type="submit" value="enviar"> <!--input submit es para crear un boton que nos permita enviar el formulario-->
+
+</form>
+
+
+
+
+
+</body>
+
+
+
+</html>

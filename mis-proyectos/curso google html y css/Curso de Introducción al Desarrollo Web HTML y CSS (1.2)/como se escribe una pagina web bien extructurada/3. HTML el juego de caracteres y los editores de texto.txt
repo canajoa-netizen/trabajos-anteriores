@@ -1,0 +1,22 @@
+3. HTML el juego de caracteres y los editores de texto
+
+BOM: es el acronimo de Byte Order Mark y es un caracter unicode que se utiliza para indicar el orden de los bytes de un fichero al principio del fiuchero
+* Bon es un caracter unicode que tiene 3 bytes. tiene esta representacion en hexadecimal EF BB BF  'i' >> ¿
+____existen dos tipos de Bytes
+que definen de que forma se almacenan los datos que ocupan mas deunbyte en el ordenador
+
+*little-endian
+
+*big-endian
+
+codificar se usa cuabdo recien empezas el ficher (si escribiste algo la va a dejar con lamisma vercion)
+convertir cuando ya lo tenes escrito el fichero
+
+
+
+
+
+
+
+
+

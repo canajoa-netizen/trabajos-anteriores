@@ -1,0 +1,27 @@
+COMPUTACION EN LA NUVE
+
+la web y el lenguaje html fueron inventados por Tim Berners-lee a finales de los 80
+
+
+dhtml : html dinamico que permite crear sitios web interactivos usando html css, js y el dom
+luego aparacio ajax : una tecnica de desarrollo web que permite crear apps interactivas
+que se ejecutan en el navegador
+ 
+
+html 5 se va a permitir codear en la nube
+en la computacion en la nube todo lo que puede ofrecer un sistema informatico
+se ofrece como servicio de modo que los usuarios puedan acceder de forma remota a traves de internet
+ademas los datos se almacenan de forma permanente en servidores de internet y se envian al navegador bajo demanda
+
+la web es una plataforma abierta basada en estanderes aceptados. por eso las aplicaciones web se pueden utilizar desde cualquier ordenador con cualquier sistema operativo
+VENTAJAS:
+1 acceder a tus aplicaciones desde cualquier sitio
+2 al estar las aplicaciones almacenadas en la web siempre estan en la ultima version
+3 con la computacion en la nube desaparece la preocupacion por el ordenador
+4 con la computacion en la nube ya no son necesarias las copias de seguridad
+5 como las plicaciones se ejecutan en la nuve no necesitaremos descargar mas programas 
+por lo que reduciria el riesgo de contaminacion por virus
+
+
+DESVENTAJAS
+1 protecion de los datos: los datos en la nube estan mas seguros pero no siempre es asi

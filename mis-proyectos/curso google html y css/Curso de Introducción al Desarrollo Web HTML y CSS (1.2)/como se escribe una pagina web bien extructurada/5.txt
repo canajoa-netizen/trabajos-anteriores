@@ -1,0 +1,259 @@
+las imagenes son el elemento principal que confiere a la web su caracter de hipermedia (capacidad de integrar en una pagina web teto , video, imagenes )
+
+la etiqueta para insertart una imagen en html es : <img> = <img/>
+
+la etiqueta <imf> tiene dos atributos obligatorios:
+
+-src : este atributo indica la ruta de la imagen
+
+-alt : es el texto alternativo que se debe visualizar cuando la imagen no se a cargado
+
+EJ: <img src="img/logo.gif" alt="logo de la empresa" />
+
+
+
+atributos adicionales de la etiqueta <img> :
+
+* width y height : para el alto y el ancho de la imagen
+
+* longdesc : para indicar la url de una pagina en la que se proporciona una descripcion larga de la imagen
+
+* ismap y usemap : para definir mapa de imagend
+
+
+
+
+atributos obsoletos (desanconsejados, utilizar css en su lugar)
+
+*aling, border, hspace, vspace
+
+
+
+
+en html se puede elegirimagenes como fondo de siertos elementos como por ejemplo
+
+* imagen de fondo  de una pagina : <body background=""> (no se debe usar, usar mejor css)
+
+* imagen fondo de una tabla : <table background="">  (no se debe usar, usar mejor css)
+
+
+
+
+que formatos graficos se pueden emplear con la etiqueta <img>? = depende del navegador
+
+*GIF (Graphics Interchange Formal) :
+
+- tipo MIME: image/gif
+
+-compresion sin perdidas
+
+-profundidad del color: paletas de colores (color indexado) de longitud variable (256 maximo)
+
+-tranparencia (1 color)
+
+- entrelazado: si
+
+-animacion: si
+
+-uso de imagenes sencillas y planas, con pocos colores (logotipos, mapas, diagramas, elementos decorativos
+
+Dithering :como el formato gif permite solo 256 colores se hizo ina tecnica que a base de nponer dos colores en un punto muy pequño genera la ilucion de que hay un tercero esa tecnica se llama Dithering
+
+
+
+*JPG/JPEG (Joint Photographic Experts Group):
+
+-tipo MIM;E: image/jpeg
+
+-comprecion de perdidas --> diferentes niveles de comprencion 
+
+-profundidad de color : 8 bits (escala de grises) 12 y 24 bits
+
+-transparencia :no
+
+-entrelazado: si
+
+-animacion: no
+
+-uso: imagenes complejas (reales) con muchos colores
+
+
+*PNG
+
+-tipo MIME
+
+-comprecion sin perdidas
+
+-profundidad de color: 1, 2, 4, 5 (color indexado); 16, 24, 32, 48, 64(color real)
+
+-transparencia: 8 o 16 bits (canal alpa)
+
+-entrelazado: si 
+
+-animacion: no (pero existe mng)
+
+-uso: los mismosque gif y jpg
+
+
+
+
+
+
+___MAPA DE IMAGEN____: los mapas de imagen = imagenes sencibles, son imagenes en las que se an definido ciertas zonas llamadas activas (sencibles o calientes) que son enlaces a otras paginas
+los mapas de imagenes se pueden procesar en el cliente (usemap) o en el servidor (ismap)
+
+mapa de imagen del lado del cliente :
+
+* <map name=""> 
+
+*<img usemap="" />
+
+*cada zona activa se define mediante una figura geometrica
+
+* existen 3 tipos de figuras geometricas:
+todas las figuras se llaman usando la etiqueta <area> que poseee los atributos shape : para indicar figura geometrica. coords : para indicar las cordenadas de las figuras geometricas. href : para indicar la url del destino del enlaces y  alt para indicar el texto alternativo
+
+.<area shape="" coords="" href="" alt="" />
+
+__tipodes de figura geometricas 
+
+- shape="rect" --> coords="x1,y1,x2,y2" =rectangulo
+
+-shape="circle"--> coords="x,y,r" = circulo
+
+-shape="poly"---> coords="x1,y1,x2,y2,......,xn,ny" = polygono
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

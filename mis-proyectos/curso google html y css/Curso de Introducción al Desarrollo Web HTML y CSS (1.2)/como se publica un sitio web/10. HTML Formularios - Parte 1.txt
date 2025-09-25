@@ -1,0 +1,146 @@
+____QUE SON LOS FORMUARIOS?___: segun la w3c un formulario es una secion de un documento que contiene
+contenido normal, codigo elementos especiales llamados controles y rotulos para esos controles
+
+los usuarios normal mente rellenan un formulario cambiando sus controles antes
+ de enviar el formulario a un agente para que lo procese, a un servidor web correo. ect...
+
+
+----PARA QUE SE UTILIZAN?---> se utilizan para que el usuario pueda mandar
+ informacion al servidor, formularios de registro, acceso de registro, formulario de contacto, comentarios en facebook
+
+
+
+-------ETIQUETAS BASICAS PARA FORMULARIOS---:
+
+---> form :la etiqueta FORM es fundamental para que el resto de elementos puedan ser enviados
+ todos los campos que se quieran enviar deben de estar entre etiquetas form. esta etiqueta no yiene representacion grafica
+
+____ATRIBUTOS DE <FORM>____
+
+
+----> action :ACTION es el unico atributo requerido para la etiqueta form, 
+espera un cadena de texto que especifique la url o ruta de accion de destino que procese los datos de la peticion
+
+-----> method :METHOD indica la forma de enviar la informacion, este atributo acepta los valores get y post si no se utilizan el formulario usara por defecto get
+
+______METODOS DE ENVIO___:para el trabajo con formularios es necesario distinguir entre dos tipo de peticiones que un cliente le hace a u8n servidor get/post
+
+
+-----:GET = formulario de busqueda
+get es el metodo que usamos normalmente al navegar al utilizarlos en un formulario los datos de envio son visibles en la url
+esta formade envio esta limita y el limite depende de cada navegador usaremos get normalmente en los casos en los que el resultado se siempre el mismo y cuando querramos que el resultado se puedaguardar
+*DATOS VISIBLES (URL)
+
+*LIMITADA :el limite depende de cada navegador
+
+*FAVORITOS
+
+
+-----:POST = formalario de registro
+POST es un metodo mas seguro para el envio de datos sencibles como contraseñas. ya quelos datos no son visibles en la url del navegador
+a demas post no tiene limite en el envio y posibilita la subida de ficheros al servidor
+
+*DATOS NO VISIBLES
+
+*SIN LIMITES
+
+*FICHEROS
+
+
+------> accept-charset :ACCEPT-CHARSET espera una lista de juegos de caracteres separados por comas
+normalmente usamos el estandar UTF-8 o ISO-8859-1
+
+--------> enctype : ENCTYPE especifica el tipo de codificacion. 
+*application/x-www-form-urlencoded (por defecto): convertira todos los espacios ensignos suma y caracteres especiales en valores ascii y hezadecimal 
+
+*multipart/form-data (text/plain): solo convierte los espacios en signos de sumar. pero los carecteres especiales no son convertidos
+
+
+
+_____ETIQUETAS PARA FORMULARIOS____
+
+---> input : la etiqueta input es de las mas utilizadas en formularios con ella podemos definir varios de los controles tipicos de los formularios entre ellas
+la etiqueta input no tiene cierre por lo tanto es inportante que lacierres asi <input.../>
+
+*texto
+
+*casilla de verificacion
+
+*casilla de opcion(radio)
+
+*Archivos
+
+*texto enmascarado (contraseña)
+
+*ocultos
+
+*botones
+
+----> name :el atributo name es comun a todos los campos de formularios (no exclusivo de input)
+esperauna cadena de texto que indica el nombre del campo al ser enviado
+
+
+------> type :para la etiqueta input type es uno de los atributos mas importantes 
+ya que define en que se convertira el control.
+
+*text = texto
+
+*checkbox = casilla de verificacion :insertan casillas de verificacion (con atributo checked se mostrara selecionado por defecto)
+
+*radio = casilla de opcion (radio) : dibujara una casilla de accion o boton tipo radio. se representa como casillas de opcion(con atributo checked se mostrara selecionado por defecto)
+
+*file = subir fichero : mustra un boton que abrira una venta para selecionar un archivo tambien mustra el nombre y la ruta del archvivo dependiendo del navegador
+
+*password = texto enmascarado
+
+*hidden = campo oculto :hidden es un campo oculto para almacenar informacion que el usuario no valla introducir de forma activa por ejemplo el tiempo que tardo el usuario en rellenar el formulario
+
+*button = boton
+___ATRIBUTOS DE TIPO BUTTON____
+---_TYPE :se usa para agregarle una accion a un boton para eso se utiliza el atributo type="button" para dotar de accion a estos botones es necesario trabajar con eventos de javascript
+---_VALUE : el atributo value aplicado a votones expesifica el texto que tendra el boton 
+
+*submit = boton de enviar : dibujaun boton enviar que al pulsarlo enviara el formulario a la accion que correspponda
+
+*image = imagen como boton de enviar :image utiliza una imagen como boton con la misma funcion que submit
+
+*reset = boton de limpiar : incerta un boton que limpiara el formulario, borrando los datos insertado por el usuario
+
+
+
+-------> disabled : disabled desabilita un campo para que no pueda ser utilizado (para cumplir estandares simpre disabled = disabled)
+la representacion depende del navegor pero el campo queda totalmente inutibilizable
+
+
+--------> readonly :funciona de forma paresida a disabled aplicado a un input de tipo texto podria ser copiado y pegado (readonly = readonly)
+
+
+---------> value : indica elvalor que tiene este campo por defecto por ejemplo podriamos poner el texto buscar en un campo para aclarar su funcionamiento (value="buscar..."/>) el susuario deberar borrarlo para insertar su propia cadena
+____ATRIBUTOS DE <input type="text">___: input es tipo texto, los input de tipo texto pueden imitar loscaracteres que se les insertan. esto es util para controlar que siertos datos que en base de datos estan limitados no lleguen con mas datos de los que se pueden almacenar
+
+*maxlenght :se encarga de la limitacion de caracteres y su valor debe de ser un numero entero
+
+*size : el atributo size tambien espera un numero y se traduce en la anchura del campo de texto en caracteres es decir que un input con size 3 sera lo sufucuente ancho para mostrar 3 caracteres pero no 4 (al estar relacionado con el estilo no se usa)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
