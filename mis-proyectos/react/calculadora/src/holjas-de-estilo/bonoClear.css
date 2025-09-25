@@ -1,0 +1,20 @@
+.boton-clear {
+    height: 37px;
+    font-size: 1.6em; /* es una unidad relativa va a ser 1.6 el tamaño de la letra de su contenedor*/
+    display: flex;
+    border-radius: 20px;
+    flex: 1 1;
+    background-color: #ac0246;
+    margin-top: 8px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    border: 2px solid whitesmoke;
+    cursor: pointer;
+
+}
+
+.boton-clear:hover {
+    background-color: red;
+}

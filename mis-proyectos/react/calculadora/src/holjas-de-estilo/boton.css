@@ -1,0 +1,28 @@
+.boton-contenedor {
+    height: 83px;
+    display: flex;
+    flex: 1 1; /*flex 1 1 sirbe para darles a todos los objetos la misma medidad */
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 38px;
+    background-color: rgba(11, 118, 212, 0.387);
+    color: #008484;
+    border-radius: 25px;
+    border: 2px solid rgba(17, 129, 234, 0.523);
+    margin: 4px;
+    cursor: pointer;
+    user-select: none;
+
+}
+
+.boton-contenedor:hover {/*hover es un estado especial del boton cuando el mouse esta sobre el cursor pero no hace click */
+  
+    background-color: rgb(164, 205, 50);
+
+}
+
+
+.operador {
+    background-color: yellow;
+}

@@ -1,0 +1,31 @@
+button {
+    width: 250px;
+    height: 80px;
+    font-size: 37px;
+    font-family: Roboto, sans-serif;
+    font-weight: bold;
+    color: antiquewhite;
+    border: 2px solid white;
+    border-radius: 15px;
+    margin: 5px;
+    cursor: pointer;
+
+}
+
+button:hover {
+
+   background-color:turquoise;
+
+}
+
+.boton-click {
+    background-color: rgb(41, 79, 233);
+
+}
+
+.boton-reiniciar {
+    background-color:rgb(207, 0, 0);
+
+}
+
+
