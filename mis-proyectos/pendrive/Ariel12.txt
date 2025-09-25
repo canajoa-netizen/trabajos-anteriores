@@ -1,0 +1,104 @@
+class Persona{
+static contadorPersona = 0;
+constructor(nombre, apellido, edad){
+this._idPersona = ++Persona.contadorPersona;
+this._nombre = nombre;
+this._apellido = apellido;
+this._edad = edad;
+}
+get idPersona (){
+return this._idPersona;
+}
+/*set idPersona (){
+return this._idPersona;}
+*/
+get nombre (){
+return this._nombre;
+}
+set nombre (nombre){
+return this._nombre;
+}
+get apellido (){
+return this._apellido;
+}
+set apellido (apellido){
+return this._apellido;
+}
+get edad (){
+return this._edad;
+}
+set edad (edad){
+return this._edad;
+}
+nombreCompleto (){
+return this._idPersona + "Nombre" + " " + this._nombre + " " + this._apellido + " " + "edad" + " " + this._edad;
+}
+
+toString (){
+return this.nombreCompleto();
+}
+}
+class Empleado extends Persona{
+
+static contadorEmpleados = 0;
+
+constructor(nombre, apellido, edad, sueldo){
+super(nombre, apellido, edad);
+this._idEmpleado = ++contadorEmpleados;
+this._sueldo = sueldo;
+}
+
+get idempleado () {
+return this._empleado;
+}
+get sueldo () {
+return this._sueldo;
+}
+set sueldo (sueldo){
+return this._sueldo;
+}
+nombreCompleto (){
+return this._idPersona + "Nombre" + " " + this._nombre + " " + this._apellido + " " + "edad" + " " + this._edad + this._sueldo;
+}
+
+toString (){
+return this.nombreCompleto();
+} 
+}
+
+class Cliente extends Persona{
+
+static contadorCliente = 0;
+
+constructor(nombre, apellido, edad, fechaRegistro){
+super(nombre, apellido, edad);
+this._idCliente = ++Cliente.contadorCliente;
+this._fechaRegistro = fechaRegistro;
+}
+
+get idfechaRegistro () {
+return this._empleado;
+}
+get idCliente () {
+return this._idCliente;
+}
+set idCliente (idCliente){
+return this._idCliente;
+}
+
+nombreCompleto (){
+return this._idPersona + "Nombre" + " " + this._nombre + " " + this._apellido + " " + "edad" + " " + this._edad + this._fechaRegistro;
+}
+
+toString (){
+return this.nombreCompleto();
+
+}
+
+}
+
+let persona1 = new Cliente('juan', 'ramirez', 28, "11 de junio");
+console.log(persona1.toString());
+
+VM700:101 1Nombre juan ramirez edad 2811 de junio
+undefined
