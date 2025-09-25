@@ -1,0 +1,15 @@
+selectores basicos css
+
+hay tres tipo de selctores basico fundamentales
+
+tipo
+
+.classe 
+
+identificasdor
+
+selector tipo :el sdelector de tipo o elemento o etiqueta. este selector hace referencia a
+todos los elementos o todas las etiquetas de un mismo articulo
+
+clase : el atributo clase es un atributo global comun a todas las etiquetas html. permite
+expesificar las clases que se aplicaran a un determinado elemento

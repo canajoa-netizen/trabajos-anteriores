@@ -1,0 +1,10 @@
+
+
+
+en html se puede  indicar que queremos aplicar una regla ccs de tres formas 
+
+1)atributo style (peor opcion por llevar emparejado un acoplamiento maximo entre html y css)
+
+2) Etiqueta <style> (en la clase anterior vimos el atributo style ahora vamos a ver la etiquete <style>)
+
+3) Etiqueta <link> con la etiqueta link reducimos al maximo el acoplamiento.

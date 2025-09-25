@@ -1,0 +1,36 @@
+propiedades para la precentacion del texto
+
+letter-spacing: define la distancia de separacion entre los caracteres de un texto
+el espacio se puede indicar con las medidas del font-size esta propiedad puede tomar valor negativo
+
+
+word-spacing define el espacio entre las palabras
+el espacio se puede indicar con las medidas del font-size esta propiedad puede tomar valor negativo
+
+
+
+line-heigth define la altura minima entre lineas de texto
+el espacio se puede indicar con las medidas del font-size 
+
+
+white-space define como se comportan los espacios en blanco dentro de un elemento
+esta propiedad puede tomar los valores 
+normal, pre, nowrap, pre-wrap, pre-line
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

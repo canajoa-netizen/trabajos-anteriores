@@ -1,0 +1,41 @@
+propiedades de css que existen para definir  el estilo del texto
+propiedad TEXT
+
+text-aling = se emplea para definir la justificacion o la alineacion del texto
+esta propiedad puede tomar los valores 
+left, right, center, justify
+
+
+text-indent especifica la sangria de la primera linea de un bloque de texto
+la sangria se puede indicar con las medidas que usamos para medir las letras
+con la propiedad font-size
+
+text-decoration esta propiedad se emplea para definir algunos adornos para el texto
+esta propiedad puede resivir los siguientes valores;
+none, underline, overline, line-through, blink 
+
+
+text-transform se utiliza para convertir en mayuscula o minuscula un texto
+esta propiedad resive los siguientes valores:
+capitalize, uppercase, lowercase, none
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

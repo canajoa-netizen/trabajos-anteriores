@@ -1,0 +1,102 @@
+clase 6 : css conceptos basicos 2 
+
+  selectores basicos css
+
+   * :Selector universal 
+-cuando se incluye en una regla selecciona todos los elementos
+- ¿Cuando lo utilizaras? Probablemente nunca.
+
+
+
+  Estados :
+
+el estado a:link { text-decoration: none; }
+-Solo aplicable a enlaces, modifica el estilo por defecto de aquellos ipervinculos
+no visitados a los que se aplique la regla 
+
+
+
+ estado a:visited { text-decoration: none; } 
+-este estado se aplicara a los ipervinculos visitados
+
+
+
+Estado a: hover{
+           text-decoration: none:
+           color: #95B3D7:
+         }
+-este estado modifica el estilo cuando cel raton esta sobre un elemento 
+al que se le aplica regla. esposible aplicar este estado a todos los elementos
+
+
+
+
+
+Estado a:active{
+            text-decoration: none:
+            color: #000
+        }
+- este estado se aplica a enlaces que estan siendo pulsados
+
+
+
+
+
+Asi como los enlaces tienen selectores particulares los e4lementos de formularios
+ que aceptan entradas por parte de usuario campos de texto listas desplegables ect...
+tambien tienen un selector que puede resultar interesante para destacar el elemnto
+que esta activo o siendo rigurosos el elemento que tiene el foco
+
+Elemento :focus (este elemento tambien se puede aplicar a enlaces)
+ 
+    :focus { border: 2px solid #385D8A; }
+- este elemento resalta los campos de una lista de formularios
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

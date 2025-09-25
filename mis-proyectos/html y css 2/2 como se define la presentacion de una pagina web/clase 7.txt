@@ -1,0 +1,96 @@
+selectores css avanzado
+
+
+ ul li { font-weight: bold;}
+-este selcto seleciona todos los elementos ul y il por igual
+
+
+ul#lista > li {font-weight: bold; }
+si entre el selector de lista " ul " y el " il " ponemos un signo " > "
+se selecionara todos los li dentro de un ul sirbe para todo selector hijo
+
+
+desafortunada mente no se puede hacer uso el menor que  " < " para selecionar un selector padre.
+
+
+
+img.new + span {font-weight: bold; } <--(en el ejemplemo vemos como se le agrega un estilo a todos los elementos spam que esten al lado de una img con la clase new
+el " + " sirve para agregar estilos a siertos elementos dependiendo de si tienen
+ otro elemento al lado o no
+
+
+
+
+first-chaild { font-size: 2em;)--> (este selector sirve para darle estilo a lña primera letra de un parrafo o un texto)
+
+li:first-chaild { font-size: 2em;) --> (el selector  "frist-chaild" junto al alamento "li" dirige la rege al primer elelmento de ese tipo que ademas se el primero anidado)
+
+
+.letra:first-letter { font-size: 2em; } --> (este elemento se aplica a la primera letra del texto del elemento selecionado)
+
+
+.linea:first-line { font-size: 2em; } --> ( este selector se aplica a la primera linea del texto del elemento seleccionado)
+
+
+
+
+ATRIBUTOS
+ 
+a[title] { font-weight:bold;} --> (si espesificamos "a[nombre de atributo] {ESTILOS}" todos los atributos con dicho nombre resiviran el mismo estilo.)
+ si quieres espesificar mas puedes igualar el atributo a una cadena de texto EJ:
+a[atributo="cadena de texto"] {ESTILO} --> (ojo distigue mayusculas de minusculas si no, no se encotrara el texto y siempre usar comillas)
+
+a [href="#"] {ESTILO;}--> este atributo seria  para decorar un enlace vacio  
+
+ 
+para selecionar elementos cuyo atributo empiese con una palabra usamops este atributo 
+a[id|=palabra] {estilo;} --> atencion con este ejemplo no podemso tener palabras separadas por espacios
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+

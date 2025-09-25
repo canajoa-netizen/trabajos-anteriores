@@ -1,0 +1,239 @@
+como definir el estilo de una lista
+
+
+la presentacion virtual de una lista se puede cambiar
+en las listas no ordenada sew puede cambiar el punto para que en ves de tener un sirculo relleno 
+puedas tener un circulo vacio  o un cuadradito de item.
+estyo se logra con la propiedad de css list-style-type ¿que valores puede tomar?
+
+ 
+
+en caso de ser una lista no ordenada list-style-type puede tomar 
+
+1) disc = puntito relleno
+
+2) circle = circulo vacio
+
+3) squere = cuadrado
+
+
+EJ
+
+ul {
+   list-style-type: square;
+   }
+
+
+
+
+lista ordenada
+en la lista ordenada se puede cambiar la lista con el atributo type
+
+
+EJ 
+
+<ol type="a"> = a primer elemento 
+                b segundo elemnto
+                c tercer elemnto
+                d cuarto elemnto
+
+
+<ol type="A"> = A primer elemento 
+                B segundo elemnto
+                C tercer elemnto
+                D cuarto elemnto
+ 
+
+<ol type="I"> = I primer elemnto
+                II segun elemnto
+                III tercer elemnto
+                IV cuarto elemnto
+
+
+<ol type="i"> = i primer elemento
+                ii segun elemento
+                iii tercer elemnto
+                iv cuarto elemnto
+
+ 
+
+pero tambien se puede aplicar el atributo list-style-type que aplica tanto para
+ lista no ordenada como para lista ordenada
+
+este atributo recive los siguientes valores en lista no ordenada
+list-style-type
+
+1) decimal
+
+2) decimal -leading-zero
+
+3) lower-roman
+
+4) upper-roman
+
+5) lower-greek
+
+6) lower-latin
+
+7) upper-latin
+
+8) armenian
+
+9) georgian
+
+10) lower-alpha
+
+11) upper-alpha
+
+
+....
+
+
+
+
+la siguiente propiedad que vamos a ver es list-style-position
+ estas lista puede tomar dos valoers
+
+1) outside
+
+2) inside
+ sirve para correr lista un  poco para adentro o afuera
+
+EJ
+
+.in {
+      list-style-type: disc;
+      list-style-position: inside
+     }
+
+
+.out {
+      list-style-type: disc;
+      list-style-position: outside    
+     }
+
+
+
+---------
+ *      :
+ *      :----> normal
+ *      :
+ *      :
+---------
+
+---------
+*       :
+*       :--------> out
+*       :
+*       :
+---------
+
+---------
+   *     :
+   *     :----->on
+   *     :
+   *     :
+----------
+
+
+el siguiente atributo list-style-image se utilizas para poner una imagen de marcador 
+de un elemento de una lista
+EJ
+
+.triangulo {
+   list-style-image: url("triangulo.png") ;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

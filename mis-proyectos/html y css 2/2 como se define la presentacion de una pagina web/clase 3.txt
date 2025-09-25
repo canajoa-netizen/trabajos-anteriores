@@ -1,0 +1,26 @@
+
+en html se puede  indicar que queremos aplicar una regla ccs de tres formas 
+
+1)atributo style (peor opcion por llevar emparejado un acoplamiento maximo entre html y css)
+
+2) Etiqueta <style> (en la clase anterior vimos el atributo style ahora vamos a ver la etiquete <style>)
+
+3) Etiqueta <link>
+
+ETIQUETA <style> : al usar la etyiqueta style reducimos el acoplamiento que existe entre html y css.
+Pero no es la mejor opcion  porque el codigo css sigue estando en el fichero de html
+
+ la etiqueta style la debemos escribir en el head de nuestra pagina web, enb las verciones antiguas
+de html era necesario incluir el atributo type en la etiqueta style para indicar el tipo de lenguaje de estilos que se utilizaba
+ 
+      EJ : >style type="text/css">
+
+la idea era permitir el uso de distintos lenguajes de estilos, pero al final soo quedo css
+
+por eso en html5 se ah simplificado y podemos escribir el etiqueta style sin el atributo type ya que tiene definido el valor como css
+
+EJ : <style>
+
+
+
+

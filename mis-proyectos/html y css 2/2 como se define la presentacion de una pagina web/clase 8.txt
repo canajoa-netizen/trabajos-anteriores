@@ -1,0 +1,33 @@
+selectores ccs3
+
+:first-child pseudo clase que permite aplicar una regla al primer hijo del selector indicado
+EJ 
+ul > li:frist-child {font-weight: bold; }
+
+complementos de :first-child
+
+:last-child --> ultimo elemento de la lista
+:nth-child(n) lista de hijos desde el principio
+:nth-last-child(n) lista de hijos desde el final
+
+
+
+
+
+:first-of-type
+:last-of-type
+:nth-of-type(n)
+:nth-last-of-type(n)
+-estos cuatros selectores son igual a los otros con la diferencia de que seleccionan
+ un hijo entre todos los que son del mismo tipo y que ocupe la posicion indicada
+
+
+operador ~ sirve para afectar a todos los fragmentos hermanos 
+
+
+
+
+
+
+
+

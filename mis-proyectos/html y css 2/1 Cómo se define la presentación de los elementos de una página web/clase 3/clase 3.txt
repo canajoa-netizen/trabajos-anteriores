@@ -1,0 +1,77 @@
+propiedades para definir el estilo del texto
+
+se definen las prtopiedades font-family, font-style, font-variant, font-weight, font-size 
+parte de la propiedad FONT
+
+font-family : permite cambiar la familia tipografica de tipo de letra.
+como son tantas se tubieron que clasificar. unas de las clasificaciones mas conocidas es la
+clasificacion tipografica de Francis Thibaudeau que divide kla famili tipografica en tres grupos
+
+1) con serifas
+
+2) sin serifas
+
+3) otras tipografias
+
+
+
+
+famila y tipos genericos
+
+serif = Times New Roman
+sans-serif = Arial
+cursive = tipografia que simula la escritura humana como lucida handwriting
+fantasi = tipografias exageradas que se emplean en anuncios y pòsteres como broadway
+monospace = courier para tipografias que ocupan exactamente la misma cantida de espacio orizontal
+
+
+font-size = espeecifica el tamaño de la letra existen varias formas de especificarlo
+ forma 1 absoluto = xx-small, x-small, small, medium, largue, x-largue, xx.largue
+
+forma 2 Relativo = larger, smaller
+
+forma 3 Tamaño = in, cm, mm, em, ex, pr, pc, px
+
+forma 4 Pôrcentaje = %
+
+
+font-weight permite elegir el espesor de la letra
+esta propiedad puede tomar los siguientes valores
+normal, bold, bolder, lighter, 100, 200, 300, 400, 500, 600, 700, 800, 900
+
+
+
+font-style permite selecionar el estilo de fuente de la letra
+esta propiedad puede tomar estos tres valores
+normal, italic, oblique
+
+font variant permite selecionar variaciones del tipo de letras
+esta propiedad puede tomar los valores normal y small-caps
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+leer clasificacion
